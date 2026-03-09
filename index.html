@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+<meta charset="UTF-8">
+<title> ⛽শাহরাস্তি</title>
+
+<button onclick="findLocation()">📍 My Location</button>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+    
+<h2>⛽শাহরাস্তি ফুয়েল ম্যাপ</h2>
+
+<div id="map"></div>
+
+<div class="legend">
+    <div class="reportBox">
+
+<h3>Report Pump Status</h3>
+
+<select id="pump">
+
+<option>Shahrasti Petrol Pump</option>
+<option>Meher South Pump</option>
+<option>Suchipara Pump</option>
+<option>Chitoshi Auto Gas</option>
+<option>Chitoshi Filling Station</option>
+
+
+</select>
+
+<select id="status">
+
+<option>🟢 লাইন নেই</option>
+<option>🟡 অল্প লাইন</option>
+<option>🔴 অনেক লাইন</option>
+<option>⚫ সরবরাহ বন্ধ</option>
+
+</select>
+
+<button onclick="submitReport()">Submit</button>
+
+</div>
+
+<p>🟢 লাইন নেই</p>
+<p>🟡 অল্প লাইন</p>
+<p>🔴 অনেক লাইন</p>
+<p>⚫ তেল নেই</p>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
